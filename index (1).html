@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navdeep Singh | HDWT Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;scroll-behavior:smooth}
+body{background:#080f1e;color:white}
+:root{--blue:#00c6ff;--purple:#7c3aed;--card:#121e33}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#101a2c;position:sticky;top:0;z-index:1000}
+.logo{font-size:25px;font-weight:bold;color:var(--blue)}
+nav a{text-decoration:none;color:white;margin-left:22px;transition:.3s}
+nav a:hover{color:var(--blue)}
+section{padding:90px 8%}
+.home{min-height:90vh;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.home h3{color:var(--blue);font-size:24px}
+.home h1{font-size:55px;margin:15px 0}
+.home h1 span{color:var(--blue)}
+.home h2{color:#c4b5fd;margin-bottom:20px}
+.home p{color:#b8c5d8;line-height:1.8;max-width:550px}
+.profile{width:290px;height:290px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--purple));display:flex;justify-content:center;align-items:center;font-size:110px;box-shadow:0 0 50px #00c6ff55;flex-shrink:0}
+.btn{display:inline-block;padding:12px 28px;background:var(--blue);color:#07111f;text-decoration:none;border:none;border-radius:30px;font-weight:bold;cursor:pointer;margin-top:25px;transition:.3s}
+.btn:hover{background:white;transform:translateY(-5px)}
+.heading{font-size:38px;text-align:center;margin-bottom:45px}
+.heading span{color:var(--blue)}
+.about-box{max-width:850px;margin:auto;text-align:center;background:var(--card);padding:35px;border-radius:18px;line-height:2;color:#cbd5e1}
+.course{color:var(--blue);font-weight:bold}
+.skills{max-width:800px;margin:auto}
+.skill{margin-bottom:25px}
+.skill-info{display:flex;justify-content:space-between;margin-bottom:10px}
+.bar{height:12px;background:#26344b;border-radius:20px;overflow:hidden}
+.progress{height:100%;background:linear-gradient(90deg,var(--blue),var(--purple));border-radius:20px}
+.project-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
+.project{background:var(--card);border:1px solid #26344b;padding:30px 22px;border-radius:18px;text-align:center;transition:.4s}
+.project:hover{transform:translateY(-12px);border-color:var(--blue);box-shadow:0 10px 30px #00c6ff22}
+.project .icon{font-size:50px;margin-bottom:15px}
+.project h3{color:var(--blue);margin-bottom:12px}
+.project p{color:#bdc9da;line-height:1.6}
+.contact-box{max-width:650px;margin:auto}
+.contact-box input,.contact-box textarea{width:100%;padding:15px;margin-bottom:15px;border:1px solid #334155;border-radius:10px;background:var(--card);color:white;outline:none}
+.contact-box textarea{height:140px;resize:vertical}
+footer{text-align:center;padding:25px;background:#101a2c;color:#94a3b8}
+.modal{position:fixed;inset:0;background:#000c;display:none;justify-content:center;align-items:center;z-index:2000;padding:15px}
+.modal-box{background:#17243b;padding:30px;width:100%;max-width:430px;max-height:90vh;overflow-y:auto;border-radius:18px;text-align:center;position:relative}
+.close{position:absolute;right:18px;top:10px;font-size:28px;cursor:pointer}
+.modal-box input{padding:12px;width:100%;margin:10px 0;border-radius:7px;border:none}
+.modal-box button{background:var(--blue);border:0;padding:10px 18px;margin:6px;border-radius:7px;cursor:pointer}
+.modal-box button:disabled{opacity:.6;cursor:not-allowed}
+.result{color:var(--blue);font-size:22px;margin:20px 0}
+@media(max-width:768px){
+header{flex-direction:column;gap:18px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0}
+.home{flex-direction:column-reverse;text-align:center}
+.home h1{font-size:39px}
+.profile{width:200px;height:200px;font-size:75px}
+section{padding:65px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">Navdeep.</div>
+<nav>
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="home" id="home">
+<div>
+<h3>Hello, Welcome to My Portfolio!</h3>
+<h1>I'm <span>Navdeep Singh</span></h1>
+<h2 id="typing">Web Developer</h2>
+<p>I am Navdeep Singh, a passionate learner currently pursuing HDWT (HTML, CSS and Web Technology). I love designing modern websites and creating interactive web applications.</p>
+<p class="course" style="margin-top:15px">Course: HDWT</p>
+<a href="#projects" class="btn">Explore My Work</a>
+</div>
+<div class="profile">👨‍💻</div>
+</section>
+
+<section id="about">
+<h2 class="heading">About <span>Me</span></h2>
+<div class="about-box">
+<h2 style="color:#00c6ff;margin-bottom:15px">Navdeep Singh</h2>
+<p>Hello! My name is Navdeep Singh. I am currently learning HDWT. I have an interest in website development, creative designing and programming. My aim is to become a professional web developer and create beautiful, responsive and user-friendly websites.</p>
+<p class="course">Currently Pursuing: HDWT Course</p>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="heading">My <span>Skills</span></h2>
+<div class="skills">
+<div class="skill"><div class="skill-info"><span>HTML</span><span>90%</span></div><div class="bar"><div class="progress" style="width:90%"></div></div></div>
+<div class="skill"><div class="skill-info"><span>CSS</span><span>85%</span></div><div class="bar"><div class="progress" style="width:85%"></div></div></div>
+<div class="skill"><div class="skill-info"><span>JavaScript</span><span>75%</span></div><div class="bar"><div class="progress" style="width:75%"></div></div></div>
+<div class="skill"><div class="skill-info"><span>Bootstrap</span><span>80%</span></div><div class="bar"><div class="progress" style="width:80%"></div></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="heading">My Mini <span>Projects</span></h2>
+<div class="project-container">
+<div class="project"><div class="icon">🧮</div><h3>Calculator</h3><p>Perform addition, subtraction, multiplication and division.</p><button class="btn" onclick="openProject('calculator')">Live Demo</button></div>
+<div class="project"><div class="icon">📝</div><h3>To-Do List</h3><p>Manage daily tasks and delete completed or unwanted tasks.</p><button class="btn" onclick="openProject('todo')">Live Demo</button></div>
+<div class="project"><div class="icon">⏰</div><h3>Digital Clock</h3><p>Display current time and date in real time.</p><button class="btn" onclick="openProject('clock')">Live Demo</button></div>
+<div class="project"><div class="icon">🎯</div><h3>Quiz App</h3><p>Test your knowledge with an interactive quiz application.</p><button class="btn" onclick="openProject('quiz')">Live Demo</button></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="heading">Contact <span>Me</span></h2>
+<form class="contact-box" id="contactForm">
+<input type="text" id="name" placeholder="Enter Your Name" required>
+<input type="email" id="email" placeholder="Enter Your Email" required>
+<textarea id="message" placeholder="Enter Your Message" required></textarea>
+<button type="submit" class="btn">Send Message</button>
+<p id="formMessage" style="color:#00c6ff;margin-top:15px"></p>
+</form>
+</section>
+
+<footer><p>© 2026 Navdeep Singh | HDWT Portfolio | All Rights Reserved</p></footer>
+
+<div class="modal" id="modal">
+<div class="modal-box">
+<span class="close" onclick="closeModal()">&times;</span>
+<h2 id="modalTitle" style="color:#00c6ff;margin-bottom:20px">Project</h2>
+<div id="modalContent"></div>
+</div>
+</div>
+
+<script>
+const typingText=["Web Developer","HTML Learner","CSS Designer","JavaScript Learner"];
+let typingIndex=0,charIndex=0,deleting=false;
+function typingEffect(){
+ const el=document.getElementById("typing"); if(!el)return;
+ const word=typingText[typingIndex];
+ charIndex += deleting ? -1 : 1;
+ el.textContent=word.substring(0,charIndex);
+ let speed=deleting?60:110;
+ if(!deleting&&charIndex===word.length){deleting=true;speed=1000}
+ else if(deleting&&charIndex===0){deleting=false;typingIndex=(typingIndex+1)%typingText.length;speed=400}
+ setTimeout(typingEffect,speed);
+}
+typingEffect();
+
+const modal=document.getElementById("modal");
+const modalTitle=document.getElementById("modalTitle");
+const modalContent=document.getElementById("modalContent");
+let clockInterval=null;
+function openProject(project){
+ modal.style.display="flex";
+ if(project==="calculator"){modalTitle.textContent="🧮 Calculator";showCalculator()}
+ if(project==="todo"){modalTitle.textContent="📝 To-Do List";showTodo()}
+ if(project==="clock"){modalTitle.textContent="⏰ Digital Clock";showClock()}
+ if(project==="quiz"){modalTitle.textContent="🎯 Quiz Application";showQuiz()}
+}
+function closeModal(){
+ modal.style.display="none";
+ if(clockInterval){clearInterval(clockInterval);clockInterval=null}
+}
+modal.addEventListener("click",e=>{if(e.target===modal)closeModal()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
+
+function showCalculator(){
+ if(clockInterval)clearInterval(clockInterval);clockInterval=null;
+ modalContent.innerHTML=`
+ <input type="text" id="calcDisplay" readonly placeholder="0" style="font-size:25px;text-align:right;background:white;color:#111">
+ <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px">
+ <button onclick="calcClear()">AC</button><button onclick="calcDelete()">DEL</button><button onclick="calcAppend('%')">%</button><button onclick="calcAppend('/')">÷</button>
+ <button onclick="calcAppend('7')">7</button><button onclick="calcAppend('8')">8</button><button onclick="calcAppend('9')">9</button><button onclick="calcAppend('*')">×</button>
+ <button onclick="calcAppend('4')">4</button><button onclick="calcAppend('5')">5</button><button onclick="calcAppend('6')">6</button><button onclick="calcAppend('-')">−</button>
+ <button onclick="calcAppend('1')">1</button><button onclick="calcAppend('2')">2</button><button onclick="calcAppend('3')">3</button><button onclick="calcAppend('+')">+</button>
+ <button onclick="calcAppend('0')">0</button><button onclick="calcAppend('.')">.</button><button onclick="calcResult()" style="grid-column:span 2">=</button>
+ </div><p id="calcError" style="color:#ff7777;margin-top:10px"></p>`;
+}
+function calcAppend(v){document.getElementById("calcDisplay").value+=v}
+function calcClear(){document.getElementById("calcDisplay").value="";document.getElementById("calcError").textContent=""}
+function calcDelete(){let d=document.getElementById("calcDisplay");d.value=d.value.slice(0,-1)}
+function calcResult(){
+ const d=document.getElementById("calcDisplay"),err=document.getElementById("calcError"),expr=d.value;
+ if(!expr)return;
+ if(!/^[0-9+\-*/%.() ]+$/.test(expr)){err.textContent="Invalid calculation!";return}
+ try{const result=Function('"use strict";return ('+expr+')')();if(!Number.isFinite(result))throw Error();d.value=Number(result.toFixed(8));err.textContent=""}
+ catch{err.textContent="Please enter a valid calculation!"}
+}
+
+function getTasks(){try{return JSON.parse(localStorage.getItem("navdeepTasks"))||[]}catch{return []}}
+function saveTasks(tasks){localStorage.setItem("navdeepTasks",JSON.stringify(tasks))}
+function showTodo(){
+ if(clockInterval)clearInterval(clockInterval);clockInterval=null;
+ modalContent.innerHTML=`<input type="text" id="todoInput" placeholder="Enter your task"><button onclick="addTask()">Add Task</button><div id="todoList" style="margin-top:15px;text-align:left"></div>`;
+ document.getElementById("todoInput").addEventListener("keydown",e=>{if(e.key==="Enter")addTask()});
+ renderTasks();
+}
+function addTask(){
+ const input=document.getElementById("todoInput"),value=input.value.trim();
+ if(!value){alert("Please enter a task!");return}
+ const tasks=getTasks();tasks.push({id:Date.now(),text:value,completed:false});saveTasks(tasks);input.value="";renderTasks();
+}
+function toggleTask(id){const tasks=getTasks().map(t=>{if(t.id===id)t.completed=!t.completed;return t});saveTasks(tasks);renderTasks()}
+function deleteTask(id){saveTasks(getTasks().filter(t=>t.id!==id));renderTasks()}
+function renderTasks(){
+ const list=document.getElementById("todoList");if(!list)return;
+ const tasks=getTasks();list.innerHTML="";
+ if(!tasks.length){list.innerHTML="<p style='color:#cbd5e1;text-align:center'>No tasks added yet!</p>";return}
+ tasks.forEach(task=>{
+  const row=document.createElement("div");row.style.cssText="display:flex;align-items:center;justify-content:space-between;gap:8px;background:#26344b;padding:10px;margin:8px 0;border-radius:8px";
+  const label=document.createElement("span");label.textContent=task.text;label.style.cssText="flex:1;overflow-wrap:anywhere";
+  if(task.completed){label.style.textDecoration="line-through";label.style.opacity=".6"}
+  const done=document.createElement("button");done.textContent=task.completed?"Undo":"Done";done.onclick=()=>toggleTask(task.id);
+  const del=document.createElement("button");del.textContent="Delete";del.style.background="#ef4444";del.onclick=()=>deleteTask(task.id);
+  row.append(label,done,del);list.appendChild(row);
+ });
+}
+
+let use24Hour=true;
+function showClock(){
+ if(clockInterval)clearInterval(clockInterval);
+ modalContent.innerHTML=`<div id="clockTime" style="font-size:38px;color:#00c6ff;font-weight:bold;margin:20px 0">00:00:00</div><div id="clockDate" style="font-size:17px;color:#cbd5e1;margin-bottom:15px"></div><button onclick="toggleClockFormat()">12 / 24 Hour</button><p style="color:#94a3b8;margin-top:15px">Live Digital Clock</p>`;
+ updateClock();clockInterval=setInterval(updateClock,1000);
+}
+function updateClock(){
+ const t=document.getElementById("clockTime"),d=document.getElementById("clockDate");if(!t||!d)return;
+ const now=new Date();
+ t.textContent=now.toLocaleTimeString("en-IN",{hour12:!use24Hour,hour:"2-digit",minute:"2-digit",second:"2-digit"});
+ d.textContent=now.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+}
+function toggleClockFormat(){use24Hour=!use24Hour;updateClock()}
+
+const quizQuestions=[
+ {question:"HTML stands for?",options:["Hyper Text Markup Language","High Text Machine Language","Hyper Tool Multi Language","None of these"],answer:0},
+ {question:"Which language is used for styling websites?",options:["HTML","CSS","Python","SQL"],answer:1},
+ {question:"Which tag creates a paragraph?",options:["<h1>","<div>","<p>","<br>"],answer:2},
+ {question:"Which language makes websites interactive?",options:["CSS","HTML","JavaScript","XML"],answer:2},
+ {question:"Which tag is used to insert an image?",options:["<img>","<image>","<picture>","<src>"],answer:0},
+ {question:"Which symbol is used for an ID selector in CSS?",options:[".","#","*","&"],answer:1},
+ {question:"Which HTML tag creates a link?",options:["<link>","<a>","<href>","<url>"],answer:1},
+ {question:"Which keyword declares a constant in JavaScript?",options:["var","let","const","fixed"],answer:2}
+];
+let currentQuestion=0,quizScore=0,selectedQuestions=[];
+function showQuiz(){
+ if(clockInterval)clearInterval(clockInterval);clockInterval=null;
+ currentQuestion=0;quizScore=0;
+ selectedQuestions=[...quizQuestions].sort(()=>Math.random()-.5).slice(0,5);
+ displayQuestion();
+}
+function displayQuestion(){
+ if(currentQuestion>=selectedQuestions.length){
+  modalContent.innerHTML=`<h2 style="color:#00c6ff">Quiz Completed! 🎉</h2><div class="result">Your Score: ${quizScore} / ${selectedQuestions.length}</div><p style="color:#cbd5e1;margin-bottom:15px">${quizScore>=4?"Excellent Work!":"Good Try! Keep Practicing!"}</p><button onclick="showQuiz()">Restart Quiz</button>`;return;
+ }
+ const q=selectedQuestions[currentQuestion];
+ modalContent.innerHTML=`<p style="color:#94a3b8;margin-bottom:15px">Question ${currentQuestion+1} of ${selectedQuestions.length}</p><h3 style="margin-bottom:20px">${q.question}</h3><div id="quizOptions" style="display:grid;gap:10px"></div><p id="quizFeedback" style="margin-top:15px;min-height:24px"></p><button id="nextQuestion" onclick="nextQuestion()" style="display:none">Next Question</button>`;
+ const box=document.getElementById("quizOptions");
+ q.options.forEach((option,index)=>{const b=document.createElement("button");b.textContent=option;b.style.width="100%";b.style.textAlign="left";b.onclick=()=>checkAnswer(index);box.appendChild(b)});
+}
+function checkAnswer(selected){
+ const q=selectedQuestions[currentQuestion],feedback=document.getElementById("quizFeedback"),buttons=document.querySelectorAll("#quizOptions button");
+ buttons.forEach(b=>b.disabled=true);
+ if(selected===q.answer){quizScore++;feedback.textContent="Correct Answer! ✅";feedback.style.color="#4ade80"}
+ else{feedback.textContent="Wrong Answer! Correct: "+q.options[q.answer];feedback.style.color="#f87171"}
+ buttons[q.answer].style.background="#16a34a";
+ if(selected!==q.answer)buttons[selected].style.background="#dc2626";
+ document.getElementById("nextQuestion").style.display="inline-block";
+}
+function nextQuestion(){currentQuestion++;displayQuestion()}
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const name=document.getElementById("name").value.trim();
+ const email=document.getElementById("email").value.trim();
+ const message=document.getElementById("message").value.trim();
+ if(!name||!email||!message){alert("Please fill all fields!");return}
+ document.getElementById("formMessage").textContent="Thank you, "+name+"! Your message has been received.";
+ this.reset();
+});
+</script>
+</body>
+</html>
